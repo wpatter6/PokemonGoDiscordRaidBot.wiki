@@ -17,7 +17,7 @@
 * Time spans can be updated by the post creator simply saying "ends in 1:30" or "ends at 4:30 pm" in chat.
 
 ### Commands can use Unique Ids or Raid boss names
-* Commands that require a [raid] parameter require a reference to the raid, most explicit being the raid's unique Id (posted just before the boss name in the raid post between brackets, ex: [aslj3]) 
+* Commands that require a [raid] parameter require a reference to the raid, most explicit being the raid's unique Id (posted just before the boss name in the raid post between brackets, ex: `[aslj3]`) 
 * If you created a raid, you can reference it in commands using the boss name.  For example: `!delete arti` or `!location zapdos 3rd and main`
 * If you have created multiple posts with the same boss name, the one with the most recent discussion will be used.
 * This does not work with the `!merge` command, only unique ids can be used to merge to remove ambiguitiy.
