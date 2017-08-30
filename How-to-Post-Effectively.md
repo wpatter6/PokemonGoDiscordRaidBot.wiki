@@ -3,7 +3,7 @@
 ### Raid discussion threads
 * Discussing an existing raid will not create a new post, it will add you to the thread for that raid.  
 * To post a new raid, include a different location in your message from the raid that's been posted already.
-* For example, if no other Articunos have been posted in the channel, simply the word `Arti` will post a new raid.  Once the raid exists, if another user just writes `Arti`, they will be added to the existing post's discussion thread instead of creating a new post.
+* For example, if no other Articunos have been posted in the channel, simply the word `Arti` will post a new raid.  Once the raid exists, if another user just writes `Arti`, they will be added to the existing post's discussion thread instead of creating a new post.  If the second user includes a location, it will create a new Articuno post.
 
 ### Only post one raid in a single message
 * It may be possible in the future to post multiple raids at once, for now, it is not.
