@@ -1,4 +1,4 @@
-Below is a message which can be pinned to your server's announcements when you deploy this bot to the server, explaining to users how to easily use the bot:
+Below is a message which can be pinned to your server's announcements or in the raid-bot channel when you deploy this bot to the server, explaining to users how to easily use the bot:
 
 ***
 
