@@ -1,17 +1,20 @@
 ### Raid discussion threads
-*Discussing an existing raid will not create a new post, it will add you to the thread for that raid.  To post a new raid, include a location different from the one that's been posted already.*
+* Discussing an existing raid will not create a new post, it will add you to the thread for that raid.  To post a new raid, include a location different from the one that's been posted already.
 
 ### Only post one raid in a single message
-*It may be possible in the future to post multiple raids at once, for now, it is not.*
+* It may be possible in the future to post multiple raids at once, for now, it is not.
 
 ### Post locations google can find
-*The bot will only create a link for the location if google identifies it.  Cross streets generally work well, as do locations such as parks, ponds, churches, theaters, etc.*
+* The bot will only create a link for the location if google identifies it.  
+* Cross streets generally work well, as do locations such as parks, ponds, churches, theaters, etc.
 
 ### Write time spans clearly
-*It can identify time spans like "1 hour 30 mins", or "25 m".  It also handles actual times, like "2:30pm".  However, it is currently not great at differentiating things like "ends in 15." (without the time part) from potential locations.*
+* It can identify time spans like "1 hour 30 mins", or "25 m".  It also handles actual times, like "2:30pm". 
+* However, it is currently not great at differentiating things like "ends in 15" (without the time part) from potential locations.
 
 ### If all else fails, use the commands
-*The `!raid`, `!location`, `!join` or `!delete` commands to fix any issues with the post.  Time spans can be updated by the post creator simply saying "ends in 1:30" or "ends at 4:30 pm" in chat.*
+*The `!raid`, `!location`, `!join` or `!delete` commands to fix any issues with the post.  
+* Time spans can be updated by the post creator simply saying "ends in 1:30" or "ends at 4:30 pm" in chat.
 
 ### Commands can use Unique Ids or Raid boss names
 * Commands that require a [raid] parameter require a reference to the raid, most explicit being the raid's unique Id (posted just before the boss name in the raid post between brackets, ex: [aslj3]) 
