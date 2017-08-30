@@ -1,3 +1,5 @@
+*The bot should do a good job of parsing language in such a way that a user wouldn't have to know much, if anything, about it to use it.  However, here is some clarifying info for those who want to know.*
+
 ### Raid discussion threads
 * Discussing an existing raid will not create a new post, it will add you to the thread for that raid.  To post a new raid, include a location different from the one that's been posted already.
 
