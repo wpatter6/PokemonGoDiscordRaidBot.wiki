@@ -16,6 +16,12 @@
 * It can identify time spans like "1 hour 30 mins", or "25 m".  It also handles actual times, like "2:30pm". 
 * However, it is currently not great at differentiating things like "ends in 15" (without the time part) from potential locations.
 
+### Joining Raids
+* If you join a raid's discussion thread by posting a message like "I'll join Articuno" or "omw to zap" you will be included in the raid's joined users count.
+* You can also join the raid by giving any emoji reaction to the raid post except thumbs down.
+* You can join multiple people to the raid and give a time frame for your arrival using natural language as well, such as "3 of us on the way in 10 mins" or "There are 3 here".
+* You can un-join the raid by either removing the emoji reaction (if that's how you joined) or by using the `!unjoin` command.
+
 ### If all else fails, use the commands
 * The `!raid`, `!location`, `!join` or `!delete` commands to fix any issues with the post.  
 * More info on commands [in the readme](https://github.com/wpatter6/PokemonGoDiscordRaidBot#bot-commands)
