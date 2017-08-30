@@ -17,6 +17,7 @@
 
 ### If all else fails, use the commands
 * The `!raid`, `!location`, `!join` or `!delete` commands to fix any issues with the post.  
+* More info on commands [in the readme](https://github.com/wpatter6/PokemonGoDiscordRaidBot#bot-commands)
 * Time spans can be updated by the post creator simply saying "ends in 1:30" or "ends at 4:30 pm" in chat.
 
 ### Commands can use Unique Ids or Raid boss names
