@@ -2,7 +2,7 @@
 
 ### Raid discussion threads
 * Discussing an existing raid will not create a new post, it will add you to the thread for that raid.  
-* To post a new raid, include a location different from the one that's been posted already.
+* To post a new raid, include a location different from the one that's been posted already in your message.
 
 ### Only post one raid in a single message
 * It may be possible in the future to post multiple raids at once, for now, it is not.
