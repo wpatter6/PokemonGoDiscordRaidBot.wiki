@@ -20,6 +20,7 @@
 * If you are in or join a raid's discussion thread by posting a message like "I'll join Articuno" or "omw to zap" you will be included in the raid's joined users count.
 * You can also join the raid by giving any emoji reaction to the raid post except thumbs down.
 * You can join multiple people to the raid and give a time frame for your arrival using natural language as well, such as "3 of us on the way in 10 mins" or "there's 4 heading there in 10 mins".
+* Once you have joined a raid, when others join, the bot will direct message you to let you know.  This behavior can be stopped by responding with the word "stop".
 * You can un-join the raid by either removing the emoji reaction (if that's how you joined) or by using the `!unjoin` command.
 
 ### If all else fails, use the commands
