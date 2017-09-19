@@ -17,7 +17,7 @@
 * However, it is currently not great at differentiating things like "ends in 15" (without the time part) from potential locations.
 
 ### Joining Raids
-* Any emoji response (except \:thumbsdown\: 👎, which deletes if OP or server admin) to the bot's post will join +1 to the raid.
+* Any emoji response (except 👎, which deletes if OP or server admin) to the bot's post will join +1 to the raid.
 * If you are in or join a raid's discussion thread by posting a message like "I'll join Articuno" or "omw to zap" you will be included in the raid's joined users count.
 * You can also join the raid by giving any emoji reaction to the raid post except thumbs down.
 * You can join multiple people to the raid and give a time frame for your arrival using natural language as well, such as "3 of us on the way in 10 mins" or "there's 4 heading there in 10 mins".
@@ -25,7 +25,7 @@
 * You can un-join the raid by either removing the emoji reaction (if that's how you joined) or by using the `!unjoin` command.
 
 ### If all else fails, use the commands
-* The `!raid`, `!location`, `!join` or `!delete` (or :thumbsdown: response) commands to fix any issues with the post.  
+* The `!raid`, `!location`, `!join` or `!delete` (or 👎 response) commands to fix any issues with the post.  
 * More info on commands [in the readme](https://github.com/wpatter6/PokemonGoDiscordRaidBot#bot-commands)
 * Time spans can be updated by the post creator simply saying "ends in 1:30" or "ends at 4:30 pm" in chat.
 
